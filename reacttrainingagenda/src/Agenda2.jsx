@@ -31,7 +31,7 @@ function Agenda2() {
     }
 
     return (
-        <div>
+        <div className = 'card'>
             <h1>Agenda 2</h1>
                 <p>Name: {name}</p>
                 <button onClick={updateName}>Click Me</button>
